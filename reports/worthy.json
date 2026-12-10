@@ -1,0 +1,870 @@
+{
+  "site": "https://safety.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/61/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/62/",
+      "score": 85
+    },
+    {
+      "url": "/category/aksesoris-alat-keamanan/",
+      "score": 85
+    },
+    {
+      "url": "/category/aksesoris-alat-keamanan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/aksesoris-alat-keamanan/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-kebakaran/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-kebakaran/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-kebakaran/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-keselamatan-kapal/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-keselamatan-kapal/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/alat-keselamatan-kapal/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/baju-safety/",
+      "score": 85
+    },
+    {
+      "url": "/category/baju-safety/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/baju-safety/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/detektor-gas/",
+      "score": 85
+    },
+    {
+      "url": "/category/detektor-gas/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/detektor-gas/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/kacamata-safety/",
+      "score": 85
+    },
+    {
+      "url": "/category/kacamata-safety/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/kacamata-safety/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-jatuh/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-jatuh/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-jatuh/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-pernapasan/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-pernapasan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-pernapasan/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-telinga/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-telinga/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-telinga/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-wajah-k3/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-wajah-k3/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pelindung-wajah-k3/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/safety-helmet/",
+      "score": 85
+    },
+    {
+      "url": "/category/safety-helmet/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/safety-helmet/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/sarung-tangan-safety/",
+      "score": 85
+    },
+    {
+      "url": "/category/sarung-tangan-safety/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/sarung-tangan-safety/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/sepatu-safety/",
+      "score": 85
+    },
+    {
+      "url": "/category/sepatu-safety/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/sepatu-safety/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/clothes-protection/",
+      "score": 90
+    },
+    {
+      "url": "/eye-protection/",
+      "score": 90
+    },
+    {
+      "url": "/face-protection/",
+      "score": 87
+    },
+    {
+      "url": "/fall-protection/",
+      "score": 87
+    },
+    {
+      "url": "/fire-protection/",
+      "score": 90
+    },
+    {
+      "url": "/gas-detector/",
+      "score": 87
+    },
+    {
+      "url": "/hand-protection/",
+      "score": 90
+    },
+    {
+      "url": "/head-protection/",
+      "score": 94
+    },
+    {
+      "url": "/hearing-protection/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 89
+    },
+    {
+      "url": "/marine-equipments/",
+      "score": 90
+    },
+    {
+      "url": "/medical-first-aid-equipments/",
+      "score": 87
+    },
+    {
+      "url": "/produk/clothes-protection/",
+      "score": 91
+    },
+    {
+      "url": "/produk/eye-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/face-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/fall-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/fire-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/hand-protection/",
+      "score": 91
+    },
+    {
+      "url": "/produk/hearing-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/marine-equipments/",
+      "score": 91
+    },
+    {
+      "url": "/produk/medical-first-aid-equipments/",
+      "score": 91
+    },
+    {
+      "url": "/produk/other/",
+      "score": 82
+    },
+    {
+      "url": "/produk/protection-footwear/",
+      "score": 91
+    },
+    {
+      "url": "/produk/respiratory-protection/",
+      "score": 86
+    },
+    {
+      "url": "/produk/security-equipments-accessories/",
+      "score": 91
+    },
+    {
+      "url": "/produk/traffic-equipments/",
+      "score": 86
+    },
+    {
+      "url": "/protection-footwear/",
+      "score": 87
+    },
+    {
+      "url": "/respiratory-protection/",
+      "score": 87
+    },
+    {
+      "url": "/security-equipments-accessories/",
+      "score": 90
+    },
+    {
+      "url": "/shop/911-telescopic-search-mirror/",
+      "score": 89
+    },
+    {
+      "url": "/shop/adela-hk45-body-harnes/",
+      "score": 89
+    },
+    {
+      "url": "/shop/american-fireware/",
+      "score": 89
+    },
+    {
+      "url": "/shop/atg1515-fire-blanket/",
+      "score": 89
+    },
+    {
+      "url": "/shop/banana-boat/",
+      "score": 89
+    },
+    {
+      "url": "/shop/bill-brace/",
+      "score": 91
+    },
+    {
+      "url": "/shop/boot-harvick/",
+      "score": 89
+    },
+    {
+      "url": "/shop/box-01-koper-box-emergency-kit/",
+      "score": 89
+    },
+    {
+      "url": "/shop/bronx-hand-protection/",
+      "score": 89
+    },
+    {
+      "url": "/shop/chemical-cartridge/",
+      "score": 85
+    },
+    {
+      "url": "/shop/dl-911-tas-jinjing-punggung/",
+      "score": 91
+    },
+    {
+      "url": "/shop/em62-earmuff/",
+      "score": 89
+    },
+    {
+      "url": "/shop/em92bl-earmuff/",
+      "score": 91
+    },
+    {
+      "url": "/shop/em92rd-earmuff/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ep5-foam-earplug/",
+      "score": 91
+    },
+    {
+      "url": "/shop/ep5c-foam-earplug/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fa-01-beta-tas-nursing-kit/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fa-30-organizer-medical-kit/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc2865-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc28n-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc28t-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc45-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc45n-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc48-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc48n-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fc48t-faceshield-visor/",
+      "score": 89
+    },
+    {
+      "url": "/shop/fire-helmet/",
+      "score": 89
+    },
+    {
+      "url": "/shop/flying-fish/",
+      "score": 89
+    },
+    {
+      "url": "/shop/garret-super-scanner/",
+      "score": 89
+    },
+    {
+      "url": "/shop/garret-super-wand/",
+      "score": 91
+    },
+    {
+      "url": "/shop/garret-walktrough/",
+      "score": 89
+    },
+    {
+      "url": "/shop/high-voltage/",
+      "score": 89
+    },
+    {
+      "url": "/shop/",
+      "score": 87
+    },
+    {
+      "url": "/shop/inspection-mirror-911/",
+      "score": 89
+    },
+    {
+      "url": "/shop/jaket-pemadam-kebakaran/",
+      "score": 89
+    },
+    {
+      "url": "/shop/jas-hujan-keamanan-lapangan-rc-010/",
+      "score": 89
+    },
+    {
+      "url": "/shop/jas-hujan-pekerja-kontruksi-rc-009/",
+      "score": 89
+    },
+    {
+      "url": "/shop/jas-hujan-pekerja-kontruksi-rc-012/",
+      "score": 91
+    },
+    {
+      "url": "/shop/jas-hujan-safety-rc-011/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ka91-full-body-harness/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ka91h-full-body-harness/",
+      "score": 89
+    },
+    {
+      "url": "/shop/kayak/",
+      "score": 85
+    },
+    {
+      "url": "/shop/lj-012-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-013-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-014-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-015-jual-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-016-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-017-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-018-jaket-pelampung/",
+      "score": 85
+    },
+    {
+      "url": "/shop/lj-019-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/lj-atunas-jaket-pelampung/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-415-chemical-resistance-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-450-chemical-resistance-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-491-chemical-resistance-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-492-chemical-resistance-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-770-cold-resistance-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mapa-840-heat-mech-res-gloves/",
+      "score": 89
+    },
+    {
+      "url": "/shop/mc-01-jual-sarung-tangan-mechanix/",
+      "score": 89
+    },
+    {
+      "url": "/shop/no-camera/",
+      "score": 85
+    },
+    {
+      "url": "/shop/no-fire/",
+      "score": 85
+    },
+    {
+      "url": "/shop/no-smoking/",
+      "score": 89
+    },
+    {
+      "url": "/shop/nomex-fire-fighter/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np102-dust-google/",
+      "score": 91
+    },
+    {
+      "url": "/shop/np104-chemical-google/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np105-anti-fog-google/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np303-dust-respirator/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np305-chemical-respirator/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np306-chemical-respirator/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np354-earplug/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np364-earplug/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np727-safety-belt/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np737-safety-belt/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np747-linements-safety-belt/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np757-safety-belt/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np787-parachute-type-safety-harness/",
+      "score": 89
+    },
+    {
+      "url": "/shop/np787h-parachute-type-safety-harness/",
+      "score": 89
+    },
+    {
+      "url": "/shop/parsun-t-15bml/",
+      "score": 89
+    },
+    {
+      "url": "/shop/pf2-filter/",
+      "score": 89
+    },
+    {
+      "url": "/shop/pf3a-carbon-filter/",
+      "score": 89
+    },
+    {
+      "url": "/shop/pf5-pre-filter/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ps03b3-safety-spactacle/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ps03b3c-safety-spactacle/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ps03c-safety-spectacle/",
+      "score": 89
+    },
+    {
+      "url": "/shop/ps09c-safety-spactacle/",
+      "score": 89
+    },
+    {
+      "url": "/shop/r-911-tas-punggung-medis-first-aid/",
+      "score": 91
+    },
+    {
+      "url": "/shop/r-911-tas-punggung-medis/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rafting-boat/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rain-coat-safety-lapangan-rc-014/",
+      "score": 91
+    },
+    {
+      "url": "/shop/rain-coat-safety-lapangan-rc-015/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rc-006-jas-hujan-lapangan-kuning/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rc-007-supplier-safety-coat-harga-pabrik/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rc-008-jas-hujan-pertambangan/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rc101-dust-cartridge/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rcb200-retracable-connecting-bar/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rfa-05-ransel-medis/",
+      "score": 89
+    },
+    {
+      "url": "/shop/rigid-hull-boats/",
+      "score": 89
+    },
+    {
+      "url": "/shop/river-bugs/",
+      "score": 91
+    },
+    {
+      "url": "/shop/rv1-reflective-vest/",
+      "score": 89
+    },
+    {
+      "url": "/shop/seabon/",
+      "score": 85
+    },
+    {
+      "url": "/shop/sepatu-boot-electric-dielectric-8854/",
+      "score": 85
+    },
+    {
+      "url": "/shop/sepatu-boot-electric-dielectric-9726/",
+      "score": 85
+    },
+    {
+      "url": "/shop/sepatu-boots-9604/",
+      "score": 85
+    },
+    {
+      "url": "/shop/sepatu-boots-9605/",
+      "score": 85
+    },
+    {
+      "url": "/shop/sepatu-chainsaw-boots-tipe-8932/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sepatu-chainsaw-boots-tipe-9733/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sepatu-chainsaw-boots-tipe-9803/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sepatu-pertambangan-mining-boots-tipe-9805/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sepatu-pertambangan-mining-boots-tipe-9815/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sg152-dust-google/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sg154-chemical-google/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sign-stop-20cm-with-handle/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sil1515-fire-blanket/",
+      "score": 89
+    },
+    {
+      "url": "/shop/spider-bungee-cords/",
+      "score": 89
+    },
+    {
+      "url": "/shop/spider-hand-protection/",
+      "score": 89
+    },
+    {
+      "url": "/shop/st-001-jual-sarung-tangan-safety/",
+      "score": 89
+    },
+    {
+      "url": "/shop/st-002-jual-sarung-tangan-harga-grosir/",
+      "score": 89
+    },
+    {
+      "url": "/shop/steel-body-padlocks/",
+      "score": 89
+    },
+    {
+      "url": "/shop/steering-wheel-lock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-01-sarung-tangan-oakley-original/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-02-jual-sarung-tangan-oakley/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-03-sarung-tangan-oakley/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-04-sarung-tangan-oakley/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-05-distributor-sarung-tangan-oakley/",
+      "score": 89
+    },
+    {
+      "url": "/shop/sto-06-grosir-sarung-tangan-oakley/",
+      "score": 91
+    },
+    {
+      "url": "/shop/tc70-traffic-cone/",
+      "score": 89
+    },
+    {
+      "url": "/shop/tc80-traffic-cone/",
+      "score": 89
+    },
+    {
+      "url": "/shop/td-350-elite-nursing-bag/",
+      "score": 89
+    },
+    {
+      "url": "/shop/td-352-tas-medical-organizer-kit/",
+      "score": 89
+    },
+    {
+      "url": "/shop/titanium-green-series-padlock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/titanium-series-padlock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/tr-2002-full-face-respirator/",
+      "score": 89
+    },
+    {
+      "url": "/shop/trailer-lock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/u-bar-lock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/uni-wall-switch-padlock/",
+      "score": 89
+    },
+    {
+      "url": "/shop/use-eyeglass/",
+      "score": 89
+    },
+    {
+      "url": "/shop/use-goggles/",
+      "score": 89
+    },
+    {
+      "url": "/shop/use-hearing-protection/",
+      "score": 89
+    },
+    {
+      "url": "/shop/use-helmet/",
+      "score": 89
+    },
+    {
+      "url": "/shop/use-life-jacket/",
+      "score": 89
+    },
+    {
+      "url": "/shop/waterpark-system/",
+      "score": 89
+    },
+    {
+      "url": "/shop/weather-covered-padlocks/",
+      "score": 89
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/traffic-equipments/",
+      "score": 90
+    }
+  ]
+}
